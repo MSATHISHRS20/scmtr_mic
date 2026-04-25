@@ -1,0 +1,105 @@
+{
+    "headerField": {
+        "indicator": "P",
+        "messageID": "TRCHE02",
+        "sequenceOrControlNumber": 55,
+        "date": "20260317",
+        "time": "T12:18",
+        "reportingEvent": "ASR",
+        "senderID": "INMAA1SLP1",
+        "receiverID": "INMAA1",
+        "versionNo": "1.0"
+    },
+    "master": {
+        "declaration": {
+            "messageType": "F",
+            "portOfReporting": "INMAA1",
+            "jobNo": 55,
+            "jobDate": "20260317",
+            "reportingEvent": "ASR"
+        },
+        "location": {
+            "reportingPartyType": "ATP",
+            "reportingPartyCode": "AAJCS5251M",
+            "reportingLocationCode": "INMAA1SLP1",
+            "reportingLocationName": "SATTVA CFS AND LOGISTICS",
+            "authorisedPersonPAN": "EVRPS5863J"
+        },
+        "cargoDetails": [
+            {
+                "messageType": "F",
+                "cargoSequenceNo": 1,
+                "documentType": "ESB",
+                "documentSite": "INMAA1",
+                "documentNo": 1272390,
+                "documentDate": "20260306",
+                "shipmentLoadStatus": "F",
+                "packageType": "P",
+                "quantity": 10,
+                "MCINPCIN": "26PCEG03073161343200",
+                "cargoContainer": [
+                    {
+                        "messageType": "F",
+                        "equipmentSequenceNo": 1,
+                        "equipmentID": "CAIU9438915",
+                        "equipmentType": "CN",
+                        "equipmentSize": "40",
+                        "equipmentLoadStatus": "FCL",
+                        "finalDestinationLocation": "INMAA1CIT1",
+                        "eventDate": "20260311T17:36",
+                        "equipmentSealType": "ESEAL",
+                        "equipmentSealNumber": "BOLC10067594",
+                        "equipmentStatus": "94"
+                    }
+                ],
+                "cargoItnry": [
+                    {
+                        "prtOfCallSeqNmbr": 55,
+                        "prtOfCallCdd": "INMAA1",
+                        "prtOfCallName": "test",
+                        "nxtPrtOfCallCdd": "INMAA1",
+                        "nxtPrtOfCallName": "test",
+                        "modeOfTrnsprt": "1"
+                    }
+                ]
+            },
+            {
+                "messageType": "F",
+                "cargoSequenceNo": 2,
+                "documentType": "EBE",
+                "documentSite": "INMAA1",
+                "documentNo": 1272390,
+                "documentDate": "09042021",
+                "shipmentLoadStatus": "P",
+                "packageType": "P",
+                "quantity": 20,
+                "MCINPCIN": "25PCEG11242799718212",
+                "cargoContainer": [
+                    {
+                        "messageType": "F",
+                        "equipmentSequenceNo": 1,
+                        "equipmentID": "CAIU9438934",
+                        "equipmentType": "BB",
+                        "equipmentSize": "20",
+                        "equipmentLoadStatus": "FCL",
+                        "finalDestinationLocation": "INENR1AEC1",
+                        "eventDate": "20260313T12:41",
+                        "equipmentSealType": "ESEAL",
+                        "equipmentSealNumber": "KVRS70088",
+                        "equipmentStatus": "001"
+                    }
+                ],
+                "cargoItnry": [
+                    {
+                        "prtOfCallSeqNmbr": 55,
+                        "prtOfCallCdd": "INMAA1",
+                        "prtOfCallName": "test",
+                        "nxtPrtOfCallCdd": "INMAA1",
+                        "nxtPrtOfCallName": "test",
+                        "modeOfTrnsprt": "1"
+                    }
+                ]
+            }
+        ]
+    }
+}

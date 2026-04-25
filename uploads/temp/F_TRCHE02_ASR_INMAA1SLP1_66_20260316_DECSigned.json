@@ -1,0 +1,75 @@
+{
+  "headerField": {
+    "indicator": "P",
+    "time": "T11:32",
+    "messageID": "TRCHE02",
+    "receiverID": "INMAA1",
+    "versionNo": "1.0",
+    "senderID": "INMAA1SLP1",
+    "reportingEvent": "ASR",
+    "date": "20260312",
+    "sequenceOrControlNumber": 66
+  },
+  "master": {
+    "declaration": {
+      "jobDate": "20260312",
+      "reportingEvent": "ASR",
+      "portOfReporting": "INMAA1",
+      "messageType": "F",
+      "jobNo": 66
+    },
+    "location": {
+      "authorisedPersonPAN": "EVRPS5863J",
+      "reportingLocationCode": "INMAA1SLP1",
+      "reportingPartyType": "ATP",
+      "reportingLocationName": "SATTVA CFS AND LOGISTICS ",
+      "reportingPartyCode": "AAJCS5251M"
+    },
+    "cargoDetails": [
+      {
+        "cargoSequenceNo": 1,
+        "documentDate": "20260311",
+        "packUQC": "CTN",
+        "documentType": "ESB",
+        "shipmentLoadStatus": "F",
+        "packageType": "P",
+        "documentSite": "INMAA1",
+        "MCINPCIN": "26PCEG03113174263500",
+        "packetsFrom": 1,
+        "messageType": "F",
+        "documentNo": 1388106,
+        "packetsTo": 748,
+        "cargoContainer": [
+          {
+            "equipmentSealNumber": "KVRS99372",
+            "eventDate": "20260311T17:46",
+            "equipmentSealType": "BTSL",
+            "equipmentType": "CN",
+            "equipmentLoadStatus": "LCL",
+            "finalDestinationLocation": "INENR1AEC1",
+            "equipmentSequenceNo": 1,
+            "equipmentStatus": "94",
+            "messageType": "F",
+            "equipmentSize": "40",
+            "equipmentID": "UETU6638524"
+          }
+        ],
+        "cargoItnry": [
+          {
+            "prtOfCallCdd": "INMAA1",
+            "prtOfCallSeqNmbr": 66,
+            "nxtPrtOfCallCdd": "INENR1",
+            "prtOfCallName": "CHENNAI",
+            "nxtPrtOfCallName": "ENNORE",
+            "modeOfTrnsprt": "2"
+          }
+        ]
+      }
+    ]
+  },
+  "digSign": {
+    "startSignature": "dy0jnHjAhi/y+U4mu3lPOwXc1tQyveO2hviXMOW8zfjnpfFsjFypFMYTD6qrebCniRTUHQMHm0xv1yERDDu8doeojdBhpixgQS1uLYmdqOm+CWMKrmNcaaWsfV+lDQHmocGpCGwbqC4Vl8mkMmft+/s6vWj72BiXVr4nV+Xmi96eCh8ZAU7CMlhhROus6Mbd4upvgYXTIcPmqsl7JbQO/QeUAahz5Lo5TTjAiabjvZ2VC9/FymxdNAFJiUnrYFQNEULcMSFg1BuPpZnKE+8VyxjLQ6LY40rtn0PoZ0sCozBsTk3Jz/EZXPXSlrRxALE1lVDWpk0iENHYOBGaekxM0Q==",
+    "startCertificate": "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",
+    "signerVersion": "1.0"
+  }
+}
